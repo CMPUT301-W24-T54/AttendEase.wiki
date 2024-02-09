@@ -1,1 +1,1 @@
-Welcome to the AttendEase wiki!
+# Welcome to the AttendEase wiki!
