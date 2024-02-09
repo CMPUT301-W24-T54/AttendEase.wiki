@@ -1,1 +1,0 @@
-# Welcome to CMPUT 301 W23 Team 54's Wiki Page!
