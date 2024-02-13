@@ -6,5 +6,6 @@
 
 ### Project Part 2 Deliverables
 [CRC Cards](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/CRC-Cards)
+
 [Product Backlog](https://github.com/CMPUT301-W24-T54/AttendEase/issues)
 
