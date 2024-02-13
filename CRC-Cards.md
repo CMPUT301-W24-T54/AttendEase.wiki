@@ -58,3 +58,29 @@
 | Scan QR codes and validate event check-ins. | Attendee |
 | Optionally verify attendee location via geolocation. | Event |
 |   | GeolocationService |
+
+
+
+| **FirebaseService** |  
+-- | --
+| **Responsibilities** | **Collaborators** |
+| Interface with Firebase for data storage and retrieval. | Event |
+| Manage real-time updates for event attendance. | Organizer |
+| Store and retrieve user profiles and event details. | Attendee |
+
+
+
+| **Administrator** |  
+-- | --
+| **Responsibilities** | **Collaborators** |
+| Remove events, profiles, and images. | Event |
+| Browse events, profiles, and images for administrative purposes. | Attendee |
+|   | FirebaseService |
+
+
+
+| **Camera** |  
+-- | --
+| **Responsibilities** | **Collaborators** |
+| Take pictures of event QR Codes |  QRCodeScanner |
+
