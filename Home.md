@@ -11,3 +11,5 @@
 
 [Product Backlog](https://github.com/CMPUT301-W24-T54/AttendEase/issues)
 
+[User Interface and Storyboard](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/User-Interface-Storyboard)
+
