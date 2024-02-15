@@ -9,7 +9,7 @@
 
 [CRC Cards](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/CRC-Cards)
 
-[Product Backlog](https://github.com/CMPUT301-W24-T54/AttendEase/issues)
+[Product Backlog](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Product-Backlog)
 
 [User Interface and Storyboard](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/User-Interface-Storyboard)
 
