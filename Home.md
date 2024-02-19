@@ -4,6 +4,9 @@
 
 [Meetings](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Meetings#meetings)
 
+### Project Board
+
+[AttendEase Project Board](https://github.com/orgs/CMPUT301-W24-T54/projects/2)
 
 ### Project Part 2 Deliverables
 
