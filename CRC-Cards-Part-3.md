@@ -2,9 +2,7 @@
 -- | --
 | **Responsibilities**| **Collaborators**|
 | Store and manage event details (name, description, location, date, time). | Organizer |
-| Generate and manage unique QR codes for event check-ins. | QRCodeGenerator |
 | Track and update real-time attendance. | FirebaseService |
-| Generate unique promotion QR codes linking to the event. |  
 
 
 
@@ -83,4 +81,20 @@
 -- | --
 | **Responsibilities** | **Collaborators** |
 | Take pictures of event QR Codes |  QRCodeScanner |
+
+| **SignIns** |  
+-- | --
+| **Responsibilities**| **Collaborators**|
+| Store and Manage Attendee sign ups | Event |
+|  | FirebaseService |
+|  |  
+|  |  
+
+| **CheckIns** |  
+-- | --
+| **Responsibilities**| **Collaborators**|
+| Store and Manage Attendee check ins | Event |
+|  | FirebaseService |
+|  |  
+|  | 
 
