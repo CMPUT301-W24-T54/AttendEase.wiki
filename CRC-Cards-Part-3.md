@@ -79,7 +79,7 @@
 
 
 
-| **Camera** |  
+| **CapturePortraitMode** |  
 -- | --
 | **Responsibilities** | **Collaborators** |
 | Take pictures of event QR Codes |  QRCodeScanner |
