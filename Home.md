@@ -16,3 +16,17 @@
 
 [User Interface and Storyboard](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/UI-Mockups-and-Storyboard)
 
+### Project Part 3 Deliverables
+
+CRC Cards
+
+UML Diagram
+
+Sprint Planning 
+
+Story Boards
+
+[Product Backlog](https://github.com/CMPUT301-W24-T54/AttendEase/projects?query=is%3Aopen)
+
+
+
