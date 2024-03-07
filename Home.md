@@ -18,7 +18,7 @@
 
 ### Project Part 3 Deliverables
 
-CRC Cards
+[CRC Cards Part 3](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/CRC-Cards-Part-3)
 
 UML Diagram
 
