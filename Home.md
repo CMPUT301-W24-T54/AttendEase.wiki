@@ -26,7 +26,7 @@ Sprint Planning
 
 Story Boards
 
-[Product Backlog](https://github.com/CMPUT301-W24-T54/AttendEase/projects?query=is%3Aopen)
+[Product Backlog](https://github.com/orgs/CMPUT301-W24-T54/projects/2)
 
 
 
