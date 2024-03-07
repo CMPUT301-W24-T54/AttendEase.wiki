@@ -9,3 +9,5 @@
 [Meeting 4 - Thursday 22nd February 2024](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Meeting-4-%E2%80%90-Friday-22nd-February-2024)
 
 [Meeting 5 - Friday 23rd February 2024](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Meeting-5-%E2%80%90-Friday-23rd-February-2024)
+
+[Meeting 6 - Saturday 2nd March 2024](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Meeting-6-%E2%80%90-Saturday-2nd-March-2024)
