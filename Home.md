@@ -30,7 +30,7 @@
 
 ### Project Part 4 Deliverables
 
-[![AttendEaseUML](https://github.com/CMPUT301-W24-T54/AttendEase/assets/63776709/d843bdf9-86a1-40c3-89e7-632484f99476)](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/AttendEaseFinalUML)
+
 
 
 [Sprint Planning](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Meetings#meetings) 
