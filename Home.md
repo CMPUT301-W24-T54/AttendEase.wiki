@@ -39,5 +39,7 @@
 
 [Product Backlog](https://github.com/orgs/CMPUT301-W24-T54/projects/2)
 
+[Addressing TA Feedback](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Addressing-TA-Feedback)
+
 
 
