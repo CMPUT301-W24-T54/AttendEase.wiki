@@ -24,7 +24,7 @@
 
 [Sprint Planning](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/Meetings#meetings) 
 
-[UI Mockups and Storyboard](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/User-Interface-Mockups-and-Storyboard-Sequences-(Updated))
+[UI Mockups and Storyboard](https://github.com/CMPUT301-W24-T54/AttendEase/wiki/User-Interface-Mockups-and-Storyboard-Sequences-Final)
 
 [Product Backlog](https://github.com/orgs/CMPUT301-W24-T54/projects/2)
 
